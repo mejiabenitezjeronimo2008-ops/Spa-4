@@ -1,0 +1,33 @@
+	Sistema de Gestión de Citas para Spa
+
+	Descripción
+
+	Aplicación desarrollada en C# consola que permite gestionar las citas de un spa, incluyendo registro, consulta y cancelación de citas con validación de horarios.
+
+	Objetivo
+
+	Organizar la gestión de citas del spa evitando conflictos de horario y permitiendo una administración básica de clientes y servicios.
+
+
+	Tecnologías utilizadas
+
+	- Lenguaje: C#
+	- Tipo de aplicación: Consola
+
+
+	Funcionalidades actuales 
+
+	- Registrar cita
+	- Validar horario repetido
+	- Mostrar citas
+	- Cancelar cita
+
+
+	Próximas mejoras
+
+	- Implementación de concurrencia con Threads
+	- Sincronización usando lock
+	- Simulación de múltiples usuarios
+
+
+	Autores: Manuela Rodriguez, Lizeth Velez, Jeronimo Mejia
